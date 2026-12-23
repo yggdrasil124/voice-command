@@ -1,14 +1,16 @@
 # voice-command
 
-Notes and logs for setting up local voice-command tooling with **Ollama** on this machine.
+Placeholder repo for local voice-command tooling on this machine (Ollama-based).
 
-## Contents
+## Status
 
-- `ollama-pull.log` — captured output of pulling a local Ollama model.
+No runnable source yet. This repo documents the intended workstream and keeps the project linked for backup.
 
-## Notes
+## Planned setup
 
-This folder currently holds a pull log only (no runnable source yet). It is kept for backup and troubleshooting reference.
+1. Install Ollama and pull a local model (`ollama pull <model>`).
+2. Add speech-to-text and command dispatch scripts here.
+3. Document usage and keybindings.
 
 ## License
 
